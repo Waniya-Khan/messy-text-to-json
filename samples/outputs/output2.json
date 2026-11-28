@@ -1,0 +1,11 @@
+{
+  "person_name": "hamza",
+  "email": null,
+  "phone": null,
+  "date": "tomorrow",
+  "time": null,
+  "location": "bank",
+  "event_or_task": "pay 5000 to hamza",
+  "amount": "5000",
+  "other_details": null
+}

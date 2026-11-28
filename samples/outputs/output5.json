@@ -1,0 +1,12 @@
+{
+
+  "person_name": "zara",
+  "email": null,
+  "phone": null,
+  "date": "10 dec",
+  "time": "2pm",
+  "location": "office",
+  "event_or_task": "meeting with project team",
+  "amount": "25000",
+  "other_details": "tell zara to bring report"
+}

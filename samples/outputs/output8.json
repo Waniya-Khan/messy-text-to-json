@@ -1,0 +1,12 @@
+
+{
+  "person_name": null,
+  "email": null,
+  "phone": null,
+  "date": null,
+  "time": null,
+  "location": null,
+  "event_or_task": null,
+  "amount": null,
+  "other_details": null
+}
